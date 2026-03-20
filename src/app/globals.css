@@ -47,3 +47,11 @@ a {
     color-scheme: dark;
   }
 }
+
+#google_translate_element select {
+  background: #111827;
+  color: white;
+  border: none;
+  padding: 5px;
+  border-radius: 6px;
+}
