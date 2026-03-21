@@ -4,14 +4,13 @@ import {
   Box,
   Typography,
   Container,
-  Grid,
   LinearProgress,
   Stack,
   Chip,
   Paper,
 } from "@mui/material";
 
-import {Gird} from "@mui/material/Grid2"
+import Grid from "@mui/material/Unstable_Grid2";
 const skills = {
   frontend: [
     { name: "HTML", level: 90 },
