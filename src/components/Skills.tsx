@@ -11,6 +11,7 @@ import {
   Paper,
 } from "@mui/material";
 
+import {Gird} from "@mui/material/Grid2"
 const skills = {
   frontend: [
     { name: "HTML", level: 90 },
